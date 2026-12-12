@@ -1,3 +1,0 @@
-windows-curses~=2.1.0
-pyglet~=1.5.8
-Pillow~=7.0.0
